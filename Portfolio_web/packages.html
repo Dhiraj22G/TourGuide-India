@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Packages</title>
+     <style>
+        /* GENERAL STYLES */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #007BFF;
+    height: 10vh;
+    color: white;
+}
+
+header ul {
+    list-style: none;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2em;
+}
+
+/* CURRENT TOUR SECTION */
+.current-tour {
+    padding: 20px;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.current-tour ul {
+    list-style: none;
+    padding: 0;
+}
+
+.current-tour li {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+/* TOUR IMAGES SECTION */
+.tour-img {
+    padding: 20px;
+    text-align: center;
+}
+
+.tour-img .gallery {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.tour-img img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background-color: #333;
+    color: white;
+}
+
+footer nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 10px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+     </style>
+</head>
+<body>
+    <!-- HEADER SECTION -->
+    <header>
+        <ul>
+            <li onclick="myFun()"><a href="#current-tour">Packages</a></li>
+        </ul>
+    </header>
+
+    <!-- CURRENT TOUR SECTION -->
+    <section class="current-tour">
+        <h1>Explore Our Current Tours</h1>
+        <p>Discover breathtaking destinations and unforgettable experiences. Check out our latest packages below:</p>
+        <ul>
+            <li><strong>Beach Bliss:</strong> Relax on pristine beaches with this 7-day getaway.</li>
+            <li><strong>Mountain Adventure:</strong> Hike and explore the majestic mountains for 5 days.</li>
+            <li><strong>City Lights:</strong> Discover the vibrant life of major cities in this 4-day trip.</li>
+        </ul>
+    </section>
+
+    <!-- TOUR IMAGES SECTION -->
+    <section class="tour-img">
+        <h2>Gallery of Destinations</h2>
+        <div class="gallery">
+            <img src="beach.jpg" alt="Beach" />
+            <img src="mountains.jpg" alt="Mountains" />
+            <img src="city.jpg" alt="City" />
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+        <p>&copy; 2024 Tour Packages. All Rights Reserved.</p>
+        <nav>
+            <a href="#current-tour">Current Tours</a> | 
+            <a href="#tour-img">Gallery</a> | 
+            <a href="#">Contact Us</a>
+        </nav>
+    </footer>
+    
+    <!-- SCRIPT SECTION -->
+    <script>
+        function myFun() {
+            alert("Navigating to tour packages!");
+        }
+    </script>
+</body>
+</html>

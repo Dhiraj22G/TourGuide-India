@@ -1,0 +1,171 @@
+
+*{  margin: 0;
+    padding: 0;
+}
+body{
+  color: rgb(255, 255, 255);
+  font-family: 'poppins' ,sans-serif;
+  /* background-color: rgb(214, 198, 214); */
+  /* animation: slider 15s linear infinite; */
+  background: linear-gradient(to top, #780018, #4e8a00 , rgb(90, 117, 130), rgb(111, 140, 125));
+}
+/* @keyframes slider{
+    0%{background-image: url(photo-1544085311-11a028465b03.avif);}
+    35%{background-image: url(photo-1502602898657-3e91760cbb34.avif);}
+    70%{background-image: url(photo-1531366936337-7c912a4589a7.avif);}
+    100%{background-image: url(photo-1542114740389-9b46fb1e5be7.avif);}
+} */
+nav {
+    /* border-radius: 0px 0px 50px 50px; */
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 90px;
+    color: white;
+    background: linear-gradient(to top , rgb(6, 0, 15) , rgb(33, 33, 35));
+    /* background-color: rgb(11, 11, 43); */
+    box-shadow: 5px 10px 20px rgb(210, 186, 186);
+    /* animation: slider 10s linear infinite; */
+    border-radius: 4px 30px ;
+}
+nav ul { 
+display: flex;
+justify-content: center;
+}
+nav ul input { 
+text-align: center;
+}
+nav ul a {
+list-style: none;
+margin: 0px 23px;
+cursor:pointer;
+color: ghostwhite;
+text-decoration: none;
+}
+.left{
+font-size: 2rem;
+text-decoration: none;
+color: ghostwhite;
+}
+.firstsection {
+display: flex;
+justify-content: space-around;
+margin: 23px 0;
+color: rgb(0, 0, 0);
+}
+.firstsection div{
+width: 30%;
+}
+.leftsection {
+font-size: 3rem;
+color: antiquewhite;
+margin-right: 120px;
+}
+.leftsection p {
+font-size: 1.5rem;
+}
+.rightsection {
+box-shadow:5px 5px 20px rgb(113, 113, 173);
+box-sizing: border-box;
+padding: 20px;
+color: rgba(255, 255, 255, 0.934);
+border: 2px solid rgb(52, 40, 40);
+text-shadow: 10px 10px 20px rgb(29, 15, 15);
+border-radius: 10px 76px;
+
+}
+.rightsection table{
+    width: 100%;
+    color: ghostwhite;
+}
+th, td {
+    padding: 5px; /* Adjust padding to control spacing */
+    text-align: center; /* Align text to the left */
+    border: 1px solid #dddddd; /* Border styling */
+    
+}
+
+th {
+    background-color: rgb(61, 61, 82); /* Header background color */
+    color: rgb(254, 255, 255); /* Header text color */
+}
+/* .alphabet {
+font-size: 1rem;
+list-style: none;
+justify-content:center;
+}
+.destination {
+margin-top:5px ;
+height: 20%;
+width: 30%;
+}
+.destination h3 { 
+margin: 5px 5px;
+color: red;
+font-size: 2.5rem;
+}
+.destination p{
+font-size: 1rem;
+} */
+/* .dhiraj{
+    margin-left: 100px;
+    max-width: 50%;
+    padding: 20px;
+} */
+
+.infooter{
+    box-shadow: -1px -15px 30px rgb(83, 2, 4);
+}
+
+.form_section {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 300px;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+  }
+  
+  .form_section input[type="text"],
+  .form_section input[type="email"],
+  .form_section select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+  
+  .form_section input[type="button"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .form_section input[type="button"]:hover {
+    background-color: #45a049;
+  }
+  
+  .form_section label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .form_section select {
+    background-color: #fff;
+    border: 1px solid #ccc;
+  }
+  
+  .form_section input::placeholder {
+    color: #888;
+  }
+  
